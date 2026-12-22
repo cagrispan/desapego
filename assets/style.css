@@ -26,6 +26,7 @@ img{max-width:100%;display:block}
 .polaroid figcaption{position:absolute;left:0;right:0;bottom:8px;text-align:center;font-family:var(--mono);font-size:13px}
 .polaroid::before{content:"";position:absolute;left:50%;top:-10px;width:80px;height:22px;margin-left:-40px;background:rgba(244,232,200,.85);transform:rotate(3deg)}
 .topo h1{margin:8px 0 0;font-size:40px;line-height:.95;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.topo .subtitulo{margin:-4px 0 0;font-family:var(--sans);font-size:18px;font-weight:700;font-style:italic}
 .topo p{margin:0;font-family:var(--mono);font-size:13px;line-height:1.55}
 
 /* Etiqueta de retirada dentro da pagina */

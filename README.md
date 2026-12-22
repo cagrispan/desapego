@@ -1,4 +1,6 @@
-# Grande desapego
+# Desapego nômade
+
+Aprendendo a viver com menos.
 
 Site de desapego do Carlos e da Gi, publicado no GitHub Pages.
 

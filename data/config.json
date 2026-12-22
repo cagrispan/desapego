@@ -1,8 +1,8 @@
 {
-  "titulo": "Grande desapego: Carlos e Gi",
+  "titulo": "Desapego nômade",
   "siteUrl": "https://cagrispan.github.io/desapego/",
-  "descricao": "Carlos e Gi estão fazendo um grande desapego. Itens em Curitiba, retirada pessoalmente.",
-  "apresentacao": "Estamos fazendo um grande desapego. Dá uma olhada, pode ter algo para você.",
+  "descricao": "Desapego nômade: aprendendo a viver com menos. Itens do Carlos e da Gi em Curitiba, retirada pessoalmente.",
+  "apresentacao": "Carlos e Gi estão fazendo um grande desapego. Dá uma olhada, pode ter algo para você.",
   "legendaFoto": "Carlos e Gi",
   "aviso": "Itens em Curitiba. Retirada pessoalmente.",
   "avisoLongo": "Todos os itens estão em Curitiba (PR) e a retirada é feita pessoalmente.",
@@ -17,5 +17,6 @@
       "artigo": "a",
       "whatsapp": "5541999404556"
     }
-  }
+  },
+  "subtitulo": "Aprendendo a viver com menos"
 }

@@ -98,12 +98,13 @@ ${ordenados.map(cardHtml).join('\n')}
 <p class="vazio" id="nada" hidden><strong>Nada por aqui</strong>Nenhum item com essa busca. Tente outra palavra ou limpe a etiqueta.</p>`
     : `<p class="vazio"><strong>A caixa está sendo arrumada</strong>Os primeiros itens chegam em breve. Volte daqui a pouco.</p>`;
 
-  return cabecaHtml({ titulo: config.titulo, descricao: config.descricao, url: siteUrl, imagem: siteUrl + 'assets/og-site.jpg', base: '' }) +
+  return cabecaHtml({ titulo: `${config.titulo}: ${config.subtitulo.toLowerCase()}`, descricao: config.descricao, url: siteUrl, imagem: siteUrl + 'assets/og-site.jpg', base: '' }) +
 `${avisoTopo}
 <main class="wrap">
 <header class="topo">
   <figure class="polaroid" style="margin:0"><img src="assets/capa.jpg?v=${versao}" alt="Carlos e Gi na praia ao pôr do sol" width="960" height="720"><figcaption>${esc(config.legendaFoto)}</figcaption></figure>
-  <h1>Grande<br>desapego</h1>
+  <h1>Desapego<br>nômade</h1>
+  <p class="subtitulo">${esc(config.subtitulo)}</p>
   <p>${esc(config.apresentacao)}</p>
   ${caixaRetirada()}
 </header>
@@ -122,7 +123,7 @@ function paginaItem(it) {
   const titulo = `${it.nome} por ${reais(it.preco)}${it.reservado ? ' (reservado)' : ''}`;
   const descricao = [it.condicao, config.aviso].filter(Boolean).join('. ').replace(/\.\./g, '.');
   const imagem = it.fotos[0] ? siteUrl + it.fotos[0] : siteUrl + 'assets/og-site.jpg';
-  const msg = `Oi, ${dono.nome}! Vi no site do desapego e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
+  const msg = `Oi, ${dono.nome}! Vi no Desapego nômade e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
   const zap = `https://wa.me/${dono.whatsapp}?text=${encodeURIComponent(msg)}`;
   const fotos = it.fotos.map((f) => '../../' + f);
   const galeria = fotos.length
