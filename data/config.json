@@ -1,0 +1,13 @@
+{
+  "titulo": "Desapego da mudança: Carlos e Gi",
+  "siteUrl": "https://cagrispan.github.io/desapego/",
+  "descricao": "Carlos e Gi estão se mudando para o RN e desapegando do apartamento. Itens em Curitiba, retirada pessoalmente.",
+  "apresentacao": "Carlos e Gi estão se mudando de Curitiba para o RN, e o que não vai junto está aqui.",
+  "legendaFoto": "Carlos e Gi, rumo ao RN",
+  "aviso": "Itens em Curitiba. Retirada pessoalmente.",
+  "avisoLongo": "Todos os itens estão em Curitiba (PR) e a retirada é feita pessoalmente.",
+  "donos": {
+    "carlos": { "nome": "Carlos", "artigo": "o", "whatsapp": "5541995147939" },
+    "gi": { "nome": "Gi", "artigo": "a", "whatsapp": "5541999404556" }
+  }
+}
