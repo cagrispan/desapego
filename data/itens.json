@@ -1,1 +1,20 @@
-[]
+[
+  {
+    "id": "base-cooler-notebook-c3tech",
+    "nome": "Base com cooler para notebook C3Tech",
+    "preco": 75,
+    "condicao": "perfeito estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "escritório",
+      "informática"
+    ],
+    "descricao": "Base C3Tech NBC-100BK para notebooks de até 17,3\". Quatro ventoinhas com LED azul (duas de 140 mm e duas de 70 mm), display LCD para controlar a velocidade e 5 alturas de inclinação.",
+    "fotos": [
+      "fotos/base-cooler-notebook-c3tech/1.jpg"
+    ],
+    "referencia": "https://www.kabum.com.br/produto/169490/base-p-notebook-c3tech-17-3-gamer-nbc-100bk",
+    "reservado": false,
+    "adicionado": "2026-12-22"
+  }
+]

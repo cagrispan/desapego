@@ -25,6 +25,7 @@ const itens = itensBrutos.map((it, i) => {
   if (typeof it.preco !== 'number') throw new Error(`${onde}: preco deve ser numero`);
   if (!config.donos[it.dono]) throw new Error(`${onde}: dono deve ser um de ${Object.keys(config.donos).join(', ')}`);
   for (const f of it.fotos || []) if (!existsSync(join(raiz, f))) throw new Error(`${onde}: foto nao encontrada: ${f}`);
+  if (it.referencia && !/^https:\/\/[^\s"<>]+$/.test(it.referencia)) throw new Error(`${onde}: referencia deve ser um link https`);
   return { etiquetas: [], fotos: [], descricao: '', condicao: '', reservado: false, ...it };
 });
 
@@ -125,7 +126,8 @@ function paginaItem(it) {
   const dono = config.donos[it.dono];
   const url = `${siteUrl}itens/${it.id}/`;
   const titulo = `${it.nome} por ${reais(it.preco)}${it.reservado ? ' (reservado)' : ''}`;
-  const descricao = [it.condicao, config.aviso].filter(Boolean).join('. ').replace(/\.\./g, '.');
+  const cond = it.condicao ? it.condicao.charAt(0).toUpperCase() + it.condicao.slice(1) : '';
+  const descricao = [cond, config.aviso].filter(Boolean).join('. ').replace(/\.\./g, '.');
   const imagem = it.fotos[0] ? siteUrl + it.fotos[0] : siteUrl + 'assets/og-site.jpg';
   const msg = `Oi, ${dono.nome}! Vi no Desapego nômade e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
   const zap = `https://wa.me/${dono.whatsapp}?text=${encodeURIComponent(msg)}`;
@@ -151,6 +153,7 @@ ${fotos.length > 1 ? `<div class="miniaturas">${fotos.map((f, i) => `<button typ
   <span class="valor">${reais(it.preco)}</span>
   <dl>${linhas.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
   ${it.descricao ? `<p class="descricao">${esc(it.descricao)}</p>` : ''}
+  ${it.referencia ? `<a class="referencia" href="${esc(it.referencia)}" target="_blank" rel="noopener noreferrer">ver o produto novo na loja ↗</a>` : ''}
 </article>
 <div class="contato">
   ${it.reservado ? `<p class="nota"><strong>Este item está reservado.</strong> Se a reserva cair, ele volta a ficar disponível. Dá para chamar ${dono.artigo} ${esc(dono.nome)} para entrar na fila.</p>` : ''}

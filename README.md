@@ -24,6 +24,7 @@ Site de desapego do Carlos e da Gi, publicado no GitHub Pages.
   "descricao": "Texto livre.",
   "medidas": "80 x 90 x 100 cm",
   "fotos": ["fotos/poltrona-de-leitura/1.jpg"],
+  "referencia": "https://link-do-produto-novo",
   "reservado": false,
   "adicionado": "2026-12-22"
 }
@@ -31,6 +32,6 @@ Site de desapego do Carlos e da Gi, publicado no GitHub Pages.
 
 - `dono`: `carlos` ou `gi`. O item mostra um botão só, para o dono.
 - `reservado`: `true` mostra o carimbo de reservado.
-- `medidas` e `descricao` são opcionais.
+- `medidas`, `descricao` e `referencia` são opcionais. `referencia` mostra o link "ver o produto novo na loja", sem o preço da loja.
 
 Para testar localmente: `node scripts/build.mjs` e abrir `_site/index.html`.
