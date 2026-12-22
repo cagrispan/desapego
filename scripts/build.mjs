@@ -9,6 +9,7 @@ const saida = join(raiz, '_site');
 const config = JSON.parse(readFileSync(join(raiz, 'data/config.json'), 'utf8'));
 const itensBrutos = JSON.parse(readFileSync(join(raiz, 'data/itens.json'), 'utf8'));
 const siteUrl = (process.env.SITE_URL || config.siteUrl).replace(/\/?$/, '/');
+const versao = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 8); // evita cache velho de CSS e JS
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const reais = (n) => 'R$ ' + Number(n).toLocaleString('pt-BR', { minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2, maximumFractionDigits: 2 });
@@ -63,7 +64,7 @@ function cabecaHtml({ titulo, descricao, url, imagem, base }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${base}assets/style.css">
+<link rel="stylesheet" href="${base}assets/style.css?v=${versao}">
 </head>
 <body>
 `;
@@ -100,7 +101,7 @@ ${ordenados.map(cardHtml).join('\n')}
 `${avisoTopo}
 <main class="wrap">
 <header class="topo">
-  <figure class="polaroid" style="margin:0"><img src="assets/capa.jpg" alt="Carlos e Gi na praia ao pôr do sol" width="960" height="720"><figcaption>${esc(config.legendaFoto)}</figcaption></figure>
+  <figure class="polaroid" style="margin:0"><img src="assets/capa.jpg?v=${versao}" alt="Carlos e Gi na praia ao pôr do sol" width="960" height="720"><figcaption>${esc(config.legendaFoto)}</figcaption></figure>
   <h1>Desapego<br>da mudança</h1>
   <p>${esc(config.apresentacao)}</p>
   ${caixaRetirada()}
@@ -108,7 +109,7 @@ ${ordenados.map(cardHtml).join('\n')}
 ${conteudo}
 <footer class="rodape">${esc(config.avisoLongo)}<br>Item vendido sai do site.</footer>
 </main>
-${itens.length ? '<script src="assets/app.js"></script>' : ''}
+${itens.length ? '<script src="assets/app.js?v=${versao}"></script>' : ''}
 </body>
 </html>
 `;
@@ -154,7 +155,7 @@ ${fotos.length > 1 ? `<div class="miniaturas">${fotos.map((f, i) => `<button typ
 ${caixaRetirada('retirada-item')}
 <footer class="rodape">${esc(config.avisoLongo)}</footer>
 </main>
-<script src="../../assets/item.js"></script>
+<script src="../../assets/item.js?v=${versao}"></script>
 </body>
 </html>
 `;
