@@ -31,6 +31,7 @@ const itens = itensBrutos.map((it, i) => {
 const icone = {
   busca: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',
   voltar: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>',
+  compartilhar: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5"/></svg>',
   zap: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg>',
   pino: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
   foto: '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>',
@@ -79,6 +80,7 @@ function cardHtml(it) {
   const busca = [it.nome, it.descricao, it.condicao, dono.nome, ...it.etiquetas].join(' ');
   return `<li data-busca="${esc(busca)}" data-etiquetas="${esc(it.etiquetas.join(' '))}" data-preco="${it.preco}" data-data="${esc(it.adicionado || '')}">
 <a class="card" href="itens/${it.id}/">${thumb}<span class="info"><span class="nome">${esc(it.nome)}</span><span class="cond">${esc(it.condicao)}</span><span class="preco">${reais(it.preco)}</span></span>${it.reservado ? '<span class="carimbo">RESERVADO</span>' : ''}</a>
+<button type="button" class="btn-card" data-compartilhar="${esc(siteUrl + 'itens/' + it.id + '/')}" data-titulo="${esc(it.nome + ' por ' + reais(it.preco))}" aria-label="Compartilhar ${esc(it.nome)}">${icone.compartilhar}</button>
 </li>`;
 }
 
@@ -106,12 +108,14 @@ ${ordenados.map(cardHtml).join('\n')}
   <h1>Desapego<br>nômade</h1>
   <p class="subtitulo">${esc(config.subtitulo)}</p>
   <p>${esc(config.apresentacao)}</p>
+  <button type="button" class="btn-borda btn-site" data-compartilhar="${esc(siteUrl)}" data-titulo="${esc(config.titulo)}">${icone.compartilhar}compartilhar o site</button>
   ${caixaRetirada()}
 </header>
 ${conteudo}
 <footer class="rodape">${esc(config.avisoLongo)}<br>Item vendido sai do site.</footer>
 </main>
 ${itens.length ? '<script src="assets/app.js?v=${versao}"></script>' : ''}
+<script src="assets/compartilhar.js?v=${versao}"></script>
 </body>
 </html>
 `;
@@ -139,7 +143,7 @@ ${fotos.length > 1 ? `<div class="miniaturas">${fotos.map((f, i) => `<button typ
   return cabecaHtml({ titulo: `${titulo} | ${config.titulo}`, descricao, url, imagem, base: '../../' }) +
 `${avisoTopo}
 <main class="wrap">
-<nav class="topo-item"><a href="../../">${icone.voltar}voltar à caixa</a><button type="button" class="btn-borda" id="compartilhar" data-titulo="${esc(titulo)}" data-url="${esc(url)}">compartilhar</button></nav>
+<nav class="topo-item"><a href="../../">${icone.voltar}voltar à caixa</a><button type="button" class="btn-borda" data-compartilhar="${esc(url)}" data-titulo="${esc(titulo)}">${icone.compartilhar}compartilhar</button></nav>
 <div class="galeria">${galeria}${it.reservado ? '<span class="carimbo">RESERVADO</span>' : ''}</div>
 <article class="ficha">
   <div class="cabeca"><span>${dono.artigo === 'a' ? 'da' : 'do'} ${esc(dono.nome)}</span><span>${esc(it.etiquetas.join(' / '))}</span></div>
@@ -152,12 +156,13 @@ ${fotos.length > 1 ? `<div class="miniaturas">${fotos.map((f, i) => `<button typ
   ${it.reservado ? `<p class="nota"><strong>Este item está reservado.</strong> Se a reserva cair, ele volta a ficar disponível. Dá para chamar ${dono.artigo} ${esc(dono.nome)} para entrar na fila.</p>` : ''}
   <a class="btn-zap" href="${esc(zap)}" target="_blank" rel="noopener">${icone.zap}Falar com ${dono.artigo} ${esc(dono.nome)}</a>
   <p class="nota">Quem negocia este item é ${dono.artigo} ${esc(dono.nome)}. O WhatsApp abre com o nome do item e o link já escritos.</p>
-  <span class="aviso-copia" id="copiado" aria-live="polite"></span>
+  <button type="button" class="btn-borda btn-largo" data-compartilhar="${esc(url)}" data-titulo="${esc(titulo)}">${icone.compartilhar}compartilhar este item</button>
 </div>
 ${caixaRetirada('retirada-item')}
 <footer class="rodape">${esc(config.avisoLongo)}</footer>
 </main>
 <script src="../../assets/item.js?v=${versao}"></script>
+<script src="../../assets/compartilhar.js?v=${versao}"></script>
 </body>
 </html>
 `;
