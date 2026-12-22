@@ -36,7 +36,8 @@ const icone = {
   foto: '<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>',
 };
 
-const avisoTopo = `<div class="aviso">${esc(config.aviso)}</div>`;
+const avisoTopo = `<div class="aviso">${esc(config.aviso)}</div>
+<script>(function(){var a=document.querySelector('.aviso');function m(){document.documentElement.style.setProperty('--aviso-h',a.offsetHeight+'px')}m();addEventListener('resize',m)})()</script>`;
 const caixaRetirada = (classe = '') => `<p class="retirada ${classe}">${icone.pino}<span>${esc(config.avisoLongo)}</span></p>`;
 
 function cabecaHtml({ titulo, descricao, url, imagem, base }) {
@@ -102,7 +103,7 @@ ${ordenados.map(cardHtml).join('\n')}
 <main class="wrap">
 <header class="topo">
   <figure class="polaroid" style="margin:0"><img src="assets/capa.jpg?v=${versao}" alt="Carlos e Gi na praia ao pôr do sol" width="960" height="720"><figcaption>${esc(config.legendaFoto)}</figcaption></figure>
-  <h1>Desapego<br>da mudança</h1>
+  <h1>Grande<br>desapego</h1>
   <p>${esc(config.apresentacao)}</p>
   ${caixaRetirada()}
 </header>
@@ -121,7 +122,7 @@ function paginaItem(it) {
   const titulo = `${it.nome} por ${reais(it.preco)}${it.reservado ? ' (reservado)' : ''}`;
   const descricao = [it.condicao, config.aviso].filter(Boolean).join('. ').replace(/\.\./g, '.');
   const imagem = it.fotos[0] ? siteUrl + it.fotos[0] : siteUrl + 'assets/og-site.jpg';
-  const msg = `Oi, ${dono.nome}! Vi no Desapego da mudança e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
+  const msg = `Oi, ${dono.nome}! Vi no site do desapego e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
   const zap = `https://wa.me/${dono.whatsapp}?text=${encodeURIComponent(msg)}`;
   const fotos = it.fotos.map((f) => '../../' + f);
   const galeria = fotos.length

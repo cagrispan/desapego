@@ -16,7 +16,7 @@ img{max-width:100%;display:block}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* Aviso de retirada */
-.aviso{background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:13px;font-weight:700;text-align:center;padding:10px 16px;letter-spacing:.02em}
+.aviso{position:sticky;top:0;z-index:10;background:var(--ink);color:var(--paper);font-family:var(--mono);font-size:13px;font-weight:700;text-align:center;padding:10px 16px;letter-spacing:.02em}
 .aviso strong{color:#F4D9A8}
 
 /* Topo */
@@ -33,7 +33,7 @@ img{max-width:100%;display:block}
 .retirada svg{flex:none;margin-top:1px}
 
 /* Busca e etiquetas */
-.ferramentas{position:sticky;top:0;z-index:5;background:var(--kraft);padding:10px 20px;display:flex;flex-direction:column;gap:10px}
+.ferramentas{position:sticky;top:var(--aviso-h,38px);z-index:5;background:var(--kraft);padding:10px 20px;display:flex;flex-direction:column;gap:10px}
 .busca{display:flex;align-items:center;gap:10px;height:46px;padding:0 12px;background:var(--paper);border:2px dashed var(--ink)}
 .busca input{flex:1;min-width:0;border:0;outline:0;font-family:var(--mono);font-size:16px;color:var(--ink);background:transparent}
 .etiquetas{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}

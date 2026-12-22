@@ -1,4 +1,4 @@
-# Desapego da mudança
+# Grande desapego
 
 Site de desapego do Carlos e da Gi, publicado no GitHub Pages.
 
