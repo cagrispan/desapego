@@ -286,5 +286,23 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "patins-traxart-faster-7",
+    "nome": "Patins inline Traxart Faster, tamanho 7",
+    "preco": 300,
+    "precoNovo": 599,
+    "condicao": "ótima condição",
+    "dono": "gi",
+    "etiquetas": [
+      "esporte",
+      "patins"
+    ],
+    "descricao": "Patins inline Traxart Faster, preto, cinza e bege, tamanho 7. Em ótima condição.",
+    "fotos": [
+      "fotos/patins-traxart-faster-7/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
