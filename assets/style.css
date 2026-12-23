@@ -74,6 +74,7 @@ img{max-width:100%;display:block}
 .ficha{margin:16px 20px 0;padding:16px;background:var(--paper);border:2px solid var(--ink);display:flex;flex-direction:column;gap:12px}
 .ficha .cabeca{display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;border-bottom:2px dashed var(--ink);padding-bottom:8px;text-transform:uppercase}
 .ficha h1{margin:0;font-size:30px;line-height:1;font-weight:900;text-transform:uppercase}
+.ficha .preco-novo{margin:4px 0 0;font-family:var(--mono);font-size:13px;opacity:.75}
 .ficha .valor{font-family:var(--mono);font-size:28px;font-weight:700}
 .ficha dl{margin:0;font-family:var(--mono);font-size:13px;line-height:1.7}
 .ficha dl div{display:flex;gap:8px}

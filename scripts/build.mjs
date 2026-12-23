@@ -25,6 +25,7 @@ const itens = itensBrutos.map((it, i) => {
   if (typeof it.preco !== 'number') throw new Error(`${onde}: preco deve ser numero`);
   if (!config.donos[it.dono]) throw new Error(`${onde}: dono deve ser um de ${Object.keys(config.donos).join(', ')}`);
   for (const f of it.fotos || []) if (!existsSync(join(raiz, f))) throw new Error(`${onde}: foto nao encontrada: ${f}`);
+  if (it.precoNovo !== undefined && typeof it.precoNovo !== 'number') throw new Error(`${onde}: precoNovo deve ser numero`);
   if (it.referencia && !/^https:\/\/[^\s"<>]+$/.test(it.referencia)) throw new Error(`${onde}: referencia deve ser um link https`);
   return { etiquetas: [], fotos: [], descricao: '', condicao: '', reservado: false, ...it };
 });
@@ -151,6 +152,7 @@ ${fotos.length > 1 ? `<div class="miniaturas">${fotos.map((f, i) => `<button typ
   <div class="cabeca"><span>${dono.artigo === 'a' ? 'da' : 'do'} ${esc(dono.nome)}</span><span>${esc(it.etiquetas.join(' / '))}</span></div>
   <h1>${esc(it.nome)}</h1>
   <span class="valor">${reais(it.preco)}</span>
+  ${typeof it.precoNovo === 'number' ? `<p class="preco-novo">${esc(it.precoNovoRotulo || 'Preço novo aproximado para referência')}: ${reais(it.precoNovo)}</p>` : ''}
   <dl>${linhas.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
   ${it.descricao ? `<p class="descricao">${esc(it.descricao)}</p>` : ''}
   ${it.referencia ? `<a class="referencia" href="${esc(it.referencia)}" target="_blank" rel="noopener noreferrer">ver o produto novo na loja ↗</a>` : ''}

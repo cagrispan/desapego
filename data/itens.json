@@ -3,6 +3,7 @@
     "id": "base-cooler-notebook-c3tech",
     "nome": "Base com cooler para notebook C3Tech",
     "preco": 75,
+    "precoNovo": 103,
     "condicao": "perfeito estado",
     "dono": "carlos",
     "etiquetas": [
@@ -74,6 +75,7 @@
     "id": "tenis-vans-sk8-hi",
     "nome": "Tênis Vans Sk8-Hi vermelho, nº 39",
     "preco": 200,
+    "precoNovo": 450,
     "condicao": "bom estado",
     "dono": "carlos",
     "etiquetas": [
@@ -90,6 +92,7 @@
     "id": "tenis-vans-del-pato-preto",
     "nome": "Tênis Vans Sk8-Hi Del Pato MTE preto, nº 39",
     "preco": 350,
+    "precoNovo": 1000,
     "condicao": "bom estado",
     "dono": "carlos",
     "etiquetas": [
@@ -106,6 +109,7 @@
     "id": "botas-milano-38",
     "nome": "Bota de couro Milano marrom, nº 38 (serve 40)",
     "preco": 240,
+    "precoNovo": 380,
     "condicao": "ótimo estado",
     "dono": "carlos",
     "etiquetas": [
@@ -122,6 +126,7 @@
     "id": "tenis-nike-invincible-run-3-40",
     "nome": "Tênis de corrida Nike ZoomX Invincible Run 3 Flyknit, nº 40",
     "preco": 750,
+    "precoNovo": 1500,
     "condicao": "usado apenas duas vezes",
     "dono": "carlos",
     "etiquetas": [
@@ -140,6 +145,7 @@
     "id": "tenis-taygra-crossfeet-preto-40",
     "nome": "Tênis Taygra Crossfeet preto sem cadarço, nº 40",
     "preco": 80,
+    "precoNovo": 160,
     "condicao": "bom estado",
     "dono": "carlos",
     "etiquetas": [
@@ -157,6 +163,7 @@
     "id": "patins-oxelo-mf500-41",
     "nome": "Patins inline Oxelo MF500 freeride, nº 41 (acompanha bolsa)",
     "preco": 390,
+    "precoNovo": 600,
     "condicao": "ótimo estado",
     "dono": "carlos",
     "etiquetas": [
@@ -174,6 +181,7 @@
     "id": "shoulder-bag-mormaii",
     "nome": "Shoulder bag Mormaii Casual preta",
     "preco": 100,
+    "precoNovo": 160,
     "condicao": "ótimo estado",
     "dono": "carlos",
     "etiquetas": [
@@ -191,6 +199,8 @@
     "id": "bike-urbana-aro-29",
     "nome": "Bike urbana aro 29, quadro 17\", Shimano Altus 27 velocidades",
     "preco": 2250,
+    "precoNovo": 3490,
+    "precoNovoRotulo": "Preço de uma bike nova equivalente para referência",
     "condicao": "ótimo estado",
     "dono": "carlos",
     "etiquetas": [
@@ -208,6 +218,7 @@
     "id": "headset-corsair-virtuoso-se",
     "nome": "Headset Corsair Virtuoso RGB Wireless SE",
     "preco": 400,
+    "precoNovo": 950,
     "condicao": "bastante usado, funcionando perfeitamente",
     "dono": "carlos",
     "etiquetas": [
