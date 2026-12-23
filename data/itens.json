@@ -37,8 +37,10 @@
   },
   {
     "id": "chuteira-nike-phantom-venom-40",
-    "nome": "Chuteira de futsal Nike Phantom Venom, nº 40",
+    "nome": "Chuteira de futsal Nike Phantom Venom Academy, nº 40",
     "preco": 180,
+    "precoNovo": 700,
+    "precoNovoRotulo": "Preço novo de uma chuteira equivalente atual para referência",
     "condicao": "excelente estado",
     "dono": "carlos",
     "etiquetas": [
@@ -46,7 +48,7 @@
       "futebol",
       "calçados"
     ],
-    "descricao": "Chuteira de futsal Nike Phantom Venom, número 40, amarelo-claro com detalhes azul-marinho. Em excelente estado.",
+    "descricao": "Chuteira de futsal Nike Phantom Venom Academy IC, número 40, amarelo-claro com detalhes azul-marinho. Em excelente estado.",
     "fotos": [
       "fotos/chuteira-nike-phantom-venom-40/1.jpg"
     ],
@@ -55,8 +57,10 @@
   },
   {
     "id": "chuteira-nike-phantom-vision-41",
-    "nome": "Chuteira society Nike Phantom Vision cano alto, nº 41",
+    "nome": "Chuteira society Nike Phantom Vision Club cano alto, nº 41",
     "preco": 150,
+    "precoNovo": 450,
+    "precoNovoRotulo": "Preço novo de uma chuteira equivalente atual para referência",
     "condicao": "bom estado",
     "dono": "carlos",
     "etiquetas": [
@@ -64,7 +68,7 @@
       "futebol",
       "calçados"
     ],
-    "descricao": "Chuteira society Nike Phantom Vision de cano alto, número 41, prata com vermelho. Solado em ótimo estado. O elástico do tornozelo está frouxo e o cabedal tem vincos e marcas de uso.",
+    "descricao": "Chuteira society Nike Phantom Vision Club de cano alto, número 41, prata com vermelho. Solado em ótimo estado. O elástico do tornozelo está frouxo e o cabedal tem vincos e marcas de uso.",
     "fotos": [
       "fotos/chuteira-nike-phantom-vision-41/1.jpg"
     ],
