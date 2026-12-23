@@ -517,5 +517,104 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "vestido-longo-branco-bordado-m",
+    "nome": "Vestido longo branco bordado, tamanho M",
+    "preco": 100,
+    "condicao": "nunca usado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Vestido longo branco, de alças, com bordados e amarração na cintura. Tamanho M. Nunca usado.",
+    "fotos": [
+      "fotos/vestido-longo-branco-bordado-m/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "saia-couro-preta-botoes-m",
+    "nome": "Saia de couro preta com botões, tamanho M",
+    "preco": 50,
+    "condicao": "nunca usada",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Saia curta de couro preta, com botões na frente. Tamanho M. Nunca usada. A regata da foto não está à venda.",
+    "fotos": [
+      "fotos/saia-couro-preta-botoes-m/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "shorts-couro-preto-m",
+    "nome": "Shorts de couro preto, tamanho M",
+    "preco": 50,
+    "condicao": "nunca usado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Shorts de couro preto, de cintura alta, com bolsos. Tamanho M. Nunca usado. A regata da foto não está à venda.",
+    "fotos": [
+      "fotos/shorts-couro-preto-m/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "calca-jeans-skinny-amaro-40",
+    "nome": "Calça jeans skinny Amaro, nº 40",
+    "preco": 40,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Calça jeans skinny azul da Amaro, número 40 (US 6, EU 36, pela etiqueta). Em ótimo estado. A regata da foto não está à venda.",
+    "fotos": [
+      "fotos/calca-jeans-skinny-amaro-40/1.jpg",
+      "fotos/calca-jeans-skinny-amaro-40/2.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "calca-vermelha-mom-billie",
+    "nome": "Calça vermelha modelagem Mom, Billie",
+    "preco": 40,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Calça de sarja vermelha da Billie, modelagem Mom. Em ótimo estado. A regata da foto não está à venda.",
+    "fotos": [
+      "fotos/calca-vermelha-mom-billie/1.jpg",
+      "fotos/calca-vermelha-mom-billie/2.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "blazer-verde",
+    "nome": "Blazer verde",
+    "preco": 100,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Blazer verde de corte reto, com bolsos e lapela. Em ótimo estado. A regata da foto não está à venda.",
+    "fotos": [
+      "fotos/blazer-verde/1.jpg",
+      "fotos/blazer-verde/2.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
