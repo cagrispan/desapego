@@ -13,6 +13,7 @@ const versao = (process.env.GITHUB_SHA || String(Date.now())).slice(0, 8); // ev
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const reais = (n) => 'R$ ' + Number(n).toLocaleString('pt-BR', { minimumFractionDigits: Number.isInteger(Number(n)) ? 0 : 2, maximumFractionDigits: 2 });
+const valorDe = (it) => (it.doacao ? 'Doação' : reais(it.preco));
 
 // Validacao basica, para um erro no JSON nao publicar um site quebrado
 const ids = new Set();
@@ -22,7 +23,7 @@ const itens = itensBrutos.map((it, i) => {
   if (ids.has(it.id)) throw new Error(`${onde}: id repetido`);
   ids.add(it.id);
   if (!it.nome) throw new Error(`${onde}: falta nome`);
-  if (typeof it.preco !== 'number') throw new Error(`${onde}: preco deve ser numero`);
+  if (!it.doacao && typeof it.preco !== 'number') throw new Error(`${onde}: preco deve ser numero`);
   if (!config.donos[it.dono]) throw new Error(`${onde}: dono deve ser um de ${Object.keys(config.donos).join(', ')}`);
   for (const f of it.fotos || []) if (!existsSync(join(raiz, f))) throw new Error(`${onde}: foto nao encontrada: ${f}`);
   if (it.precoNovo !== undefined && typeof it.precoNovo !== 'number') throw new Error(`${onde}: precoNovo deve ser numero`);
@@ -80,9 +81,9 @@ function cardHtml(it) {
     ? `<img class="thumb" src="${esc(it.fotos[0])}" alt="" loading="lazy" width="92" height="92">`
     : `<span class="thumb" style="display:flex;align-items:center;justify-content:center">${icone.foto}</span>`;
   const busca = [it.nome, it.descricao, it.condicao, dono.nome, ...it.etiquetas].join(' ');
-  return `<li data-busca="${esc(busca)}" data-etiquetas="${esc(it.etiquetas.join(' '))}" data-preco="${it.preco}" data-data="${esc(it.adicionado || '')}">
-<a class="card" href="itens/${it.id}/">${thumb}<span class="info"><span class="nome">${esc(it.nome)}</span><span class="cond">${esc(it.condicao)}</span><span class="preco">${reais(it.preco)}</span></span>${it.reservado ? '<span class="carimbo">RESERVADO</span>' : ''}</a>
-<button type="button" class="btn-card" data-compartilhar="${esc(siteUrl + 'itens/' + it.id + '/')}" data-titulo="${esc(it.nome + ' por ' + reais(it.preco))}" aria-label="Compartilhar ${esc(it.nome)}">${icone.compartilhar}</button>
+  return `<li data-busca="${esc(busca)}" data-etiquetas="${esc(it.etiquetas.join(' '))}" data-preco="${it.doacao ? 0 : it.preco}" data-data="${esc(it.adicionado || '')}">
+<a class="card" href="itens/${it.id}/">${thumb}<span class="info"><span class="nome">${esc(it.nome)}</span><span class="cond">${esc(it.condicao)}</span><span class="preco">${esc(valorDe(it))}</span></span>${it.reservado ? '<span class="carimbo">RESERVADO</span>' : ''}</a>
+<button type="button" class="btn-card" data-compartilhar="${esc(siteUrl + 'itens/' + it.id + '/')}" data-titulo="${esc(it.doacao ? it.nome + ' (doação)' : it.nome + ' por ' + reais(it.preco))}" aria-label="Compartilhar ${esc(it.nome)}">${icone.compartilhar}</button>
 </li>`;
 }
 
@@ -126,11 +127,13 @@ ${itens.length ? '<script src="assets/app.js?v=${versao}"></script>' : ''}
 function paginaItem(it) {
   const dono = config.donos[it.dono];
   const url = `${siteUrl}itens/${it.id}/`;
-  const titulo = `${it.nome} por ${reais(it.preco)}${it.reservado ? ' (reservado)' : ''}`;
+  const titulo = `${it.doacao ? it.nome + ' (doação)' : it.nome + ' por ' + reais(it.preco)}${it.reservado ? ' (reservado)' : ''}`;
   const cond = it.condicao ? it.condicao.charAt(0).toUpperCase() + it.condicao.slice(1) : '';
   const descricao = [cond, config.aviso].filter(Boolean).join('. ').replace(/\.\./g, '.');
   const imagem = it.fotos[0] ? siteUrl + it.fotos[0] : siteUrl + 'assets/og-site.jpg';
-  const msg = `Oi, ${dono.nome}! Vi no Desapego nômade e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
+  const msg = it.doacao
+    ? `Oi, ${dono.nome}! Vi no Desapego nômade e tenho interesse na doação de: ${it.nome}. ${url}`
+    : `Oi, ${dono.nome}! Vi no Desapego nômade e tenho interesse em: ${it.nome} (${reais(it.preco)}). ${url}`;
   const zap = `https://wa.me/${dono.whatsapp}?text=${encodeURIComponent(msg)}`;
   const fotos = it.fotos.map((f) => '../../' + f);
   const galeria = fotos.length
@@ -151,8 +154,8 @@ ${fotos.length > 1 ? `<div class="miniaturas">${fotos.map((f, i) => `<button typ
 <article class="ficha">
   <div class="cabeca"><span>${dono.artigo === 'a' ? 'da' : 'do'} ${esc(dono.nome)}</span><span>${esc(it.etiquetas.join(' / '))}</span></div>
   <h1>${esc(it.nome)}</h1>
-  <span class="valor">${reais(it.preco)}</span>
-  ${typeof it.precoNovo === 'number' ? `<p class="preco-novo">${esc(it.precoNovoRotulo || 'Preço novo aproximado para referência')}: ${reais(it.precoNovo)}</p>` : ''}
+  <span class="valor">${esc(valorDe(it))}</span>
+  ${!it.doacao && typeof it.precoNovo === 'number' ? `<p class="preco-novo">${esc(it.precoNovoRotulo || 'Preço novo aproximado para referência')}: ${reais(it.precoNovo)}</p>` : ''}
   <dl>${linhas.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
   ${it.descricao ? `<p class="descricao">${esc(it.descricao)}</p>` : ''}
   ${it.referencia ? `<a class="referencia" href="${esc(it.referencia)}" target="_blank" rel="noopener noreferrer">ver o produto novo na loja ↗</a>` : ''}

@@ -33,6 +33,7 @@ Site de desapego do Carlos e da Gi, publicado no GitHub Pages.
 - `dono`: `carlos` ou `gi`. O item mostra um botão só, para o dono.
 - `reservado`: `true` mostra o carimbo de reservado.
 - `medidas`, `descricao` e `referencia` são opcionais. `referencia` mostra o link "ver o produto novo na loja", sem o preço da loja.
+- `doacao: true` marca o item como doação: no lugar do preço aparece "Doação", e a mensagem do WhatsApp fala em doação, sem valor. `preco` pode ficar de fora.
 - `precoNovo` (número) é opcional e mostra "Preço novo aproximado para referência: R$ X" abaixo do preço. Use o preço normal, nunca o de promoção. `precoNovoRotulo` troca esse texto quando a referência é outro produto.
 
 Para testar localmente: `node scripts/build.mjs` e abrir `_site/index.html`.

@@ -251,5 +251,22 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "fone-sony-branco-doacao",
+    "nome": "Fone de ouvido Sony com fio, dobrável, branco",
+    "doacao": true,
+    "condicao": "almofadas descascando muito",
+    "dono": "carlos",
+    "etiquetas": [
+      "doação",
+      "informática"
+    ],
+    "descricao": "Fone de ouvido Sony branco, com fio e conector de 3,5 mm, dobrável. As almofadas estão descascando muito.",
+    "fotos": [
+      "fotos/fone-sony-branco-doacao/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
