@@ -304,5 +304,23 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "luminaria-plataforma-9-3-4-imaginarium",
+    "nome": "Luminária Plataforma 9¾ (Harry Potter) da Imaginarium, com comando de voz",
+    "preco": 200,
+    "precoNovo": 299,
+    "precoNovoRotulo": "Preço na Imaginarium em 2020, para referência",
+    "condicao": "perfeito estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "decoração"
+    ],
+    "descricao": "Luminária redonda da Plataforma 9¾, de Harry Potter, da Imaginarium, com comando de voz. Em perfeito estado.",
+    "fotos": [
+      "fotos/luminaria-plataforma-9-3-4-imaginarium/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
