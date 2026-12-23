@@ -16,5 +16,225 @@
     "referencia": "https://www.kabum.com.br/produto/169490/base-p-notebook-c3tech-17-3-gamer-nbc-100bk",
     "reservado": false,
     "adicionado": "2026-12-22"
+  },
+  {
+    "id": "paralelas-calistenia",
+    "nome": "Par de paralelas de calistenia em aço",
+    "preco": 200,
+    "condicao": "perfeito estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "calistenia"
+    ],
+    "descricao": "Par de paralelas de chão em aço preto, marca Cross Thenics, com base em T. Boas para flexão, L-sit e prancha.",
+    "fotos": [
+      "fotos/paralelas-calistenia/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "chuteira-nike-phantom-venom-40",
+    "nome": "Chuteira de futsal Nike Phantom Venom, nº 40",
+    "preco": 180,
+    "condicao": "excelente estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "futebol",
+      "calçados"
+    ],
+    "descricao": "Chuteira de futsal Nike Phantom Venom, número 40, amarelo-claro com detalhes azul-marinho. Em excelente estado.",
+    "fotos": [
+      "fotos/chuteira-nike-phantom-venom-40/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "chuteira-nike-phantom-vision-41",
+    "nome": "Chuteira society Nike Phantom Vision cano alto, nº 41",
+    "preco": 150,
+    "condicao": "bom estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "futebol",
+      "calçados"
+    ],
+    "descricao": "Chuteira society Nike Phantom Vision de cano alto, número 41, prata com vermelho. Solado em ótimo estado. O elástico do tornozelo está frouxo e o cabedal tem vincos e marcas de uso.",
+    "fotos": [
+      "fotos/chuteira-nike-phantom-vision-41/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "tenis-vans-sk8-hi",
+    "nome": "Tênis Vans Sk8-Hi vermelho, nº 39",
+    "preco": 200,
+    "condicao": "bom estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Tênis Vans Sk8-Hi de cano alto em lona vermelha, número 39 (US 8.5, 26,5 cm). A cor está desbotada pelo uso e o forro interno do calcanhar está descascando.",
+    "fotos": [
+      "fotos/tenis-vans-sk8-hi/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "tenis-vans-del-pato-preto",
+    "nome": "Tênis Vans Sk8-Hi Del Pato MTE preto, nº 39",
+    "preco": 350,
+    "condicao": "bom estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Tênis Vans Sk8-Hi Del Pato MTE todo preto, com bico estilo bota de pato e tratamento Scotchgard. Número 39 (US 8.5, 26,5 cm).",
+    "fotos": [
+      "fotos/tenis-vans-del-pato-preto/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "botas-milano-38",
+    "nome": "Bota de couro Milano marrom, nº 38 (serve 40)",
+    "preco": 240,
+    "condicao": "ótimo estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Bota masculina de couro marrom da Milano, cano curto, com cadarço e biqueira costurada. Etiqueta 38, mas a forma é grande: serve para quem calça 40.",
+    "fotos": [
+      "fotos/botas-milano-38/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "tenis-nike-invincible-run-3-40",
+    "nome": "Tênis de corrida Nike ZoomX Invincible Run 3 Flyknit, nº 40",
+    "preco": 750,
+    "condicao": "usado apenas duas vezes",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "corrida",
+      "calçados"
+    ],
+    "descricao": "Tênis de corrida Nike ZoomX Invincible Run 3 em Flyknit preto mesclado, com entressola branca pontilhada. Número 40. Usado apenas duas vezes.",
+    "fotos": [
+      "fotos/tenis-nike-invincible-run-3-40/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "tenis-taygra-crossfeet-preto-40",
+    "nome": "Tênis Taygra Crossfeet preto sem cadarço, nº 40",
+    "preco": 80,
+    "condicao": "bom estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Tênis Taygra Crossfeet preto, de calçar sem cadarço, com cabedal tipo meia. Fabricação artesanal brasileira. Número 40.",
+    "fotos": [
+      "fotos/tenis-taygra-crossfeet-preto-40/1.jpg"
+    ],
+    "referencia": "https://loja-taygra.com.br/product.php?id_product=813",
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "patins-oxelo-mf500-41",
+    "nome": "Patins inline Oxelo MF500 freeride, nº 41 (acompanha bolsa)",
+    "preco": 390,
+    "condicao": "ótimo estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "patins"
+    ],
+    "descricao": "Patins inline Oxelo MF500, modelo freeride de bota rígida, preto com azul. Rodas de 80 mm (86A), rolamentos ABEC 7, chassi de alumínio de 243 mm, sem freio. Número 41. Acompanha bolsa.",
+    "fotos": [
+      "fotos/patins-oxelo-mf500-41/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "shoulder-bag-mormaii",
+    "nome": "Shoulder bag Mormaii Casual preta",
+    "preco": 100,
+    "condicao": "ótimo estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "bolsas"
+    ],
+    "descricao": "Bolsa transversal Mormaii preta, de material emborrachado, com dois compartimentos com zíper e alça ajustável com o logo da marca.",
+    "fotos": [
+      "fotos/shoulder-bag-mormaii/1.jpg"
+    ],
+    "referencia": "https://www.lojasrenner.com.br/p/shoulder-bag-mormaii-casual-preta/-/A-7010701575900-br.lr",
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "bike-urbana-aro-29",
+    "nome": "Bike urbana aro 29, quadro 17\", Shimano Altus 27 velocidades",
+    "preco": 2250,
+    "condicao": "ótimo estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "bicicleta"
+    ],
+    "descricao": "Bike urbana aro 29 preta, quadro 17\", montada por um mecânico de bikeshop. Grupo Shimano Altus 3x9 (27 velocidades), rodas Shimano Deore XT, pneus Pirelli 700x38 e freio a disco hidráulico. Em ótimo estado.\nO preço é só da bike. Capacete, bolsa de quadro, suporte e lanterna são negociáveis.",
+    "fotos": [
+      "fotos/bike-urbana-aro-29/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "headset-corsair-virtuoso-se",
+    "nome": "Headset Corsair Virtuoso RGB Wireless SE",
+    "preco": 400,
+    "condicao": "bastante usado, funcionando perfeitamente",
+    "dono": "carlos",
+    "etiquetas": [
+      "informática",
+      "games"
+    ],
+    "descricao": "Headset Corsair Virtuoso RGB Wireless SE, com conchas de alumínio escovado, microfone destacável e cabo USB. Bastante usado, mas funcionando perfeitamente. As almofadas já foram trocadas. O arco está bem gasto e as conchas têm marcas de uso.\nAcompanha receptor sem fio e case.",
+    "fotos": [
+      "fotos/headset-corsair-virtuoso-se/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "fone-headrush-hrf-581",
+    "nome": "Fone Headrush HRF 581 Bluetooth com cancelamento de ruído ativo, com case",
+    "preco": 100,
+    "condicao": "gasto, funcionando perfeitamente",
+    "dono": "carlos",
+    "etiquetas": [
+      "informática"
+    ],
+    "descricao": "Fone over-ear Headrush HRF 581, comprado no Canadá. Bluetooth com NFC, cancelamento de ruído ativo (liga e desliga) e entrada para cabo 3,5 mm. Dobrável, com arco de alumínio escovado. Gasto, mas funciona perfeitamente. O couro do arco e das almofadas está descascando.\nAcompanha case rígido com zíper.",
+    "fotos": [
+      "fotos/fone-headrush-hrf-581/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
