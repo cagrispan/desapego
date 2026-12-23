@@ -268,5 +268,23 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "caneleiras-kipsta-m",
+    "nome": "Caneleiras de futebol Kipsta pretas, tamanho M",
+    "preco": 45,
+    "precoNovo": 60,
+    "condicao": "pouco usadas",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte",
+      "futebol"
+    ],
+    "descricao": "Par de caneleiras de futebol Kipsta (Decathlon), pretas, tamanho M. Pouco usadas, ainda com as etiquetas.",
+    "fotos": [
+      "fotos/caneleiras-kipsta-m/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
