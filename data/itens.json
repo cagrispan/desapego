@@ -602,14 +602,14 @@
   },
   {
     "id": "blazer-verde",
-    "nome": "Blazer verde",
+    "nome": "Blazer verde, tamanho M",
     "preco": 100,
     "condicao": "ótimo estado",
     "dono": "gi",
     "etiquetas": [
       "roupas"
     ],
-    "descricao": "Blazer verde de corte reto, com bolsos e lapela. Em ótimo estado. A regata da foto não está à venda.",
+    "descricao": "Blazer verde de corte reto, com bolsos e lapela. Tamanho M. Em ótimo estado. A regata da foto não está à venda.",
     "fotos": [
       "fotos/blazer-verde/1.jpg",
       "fotos/blazer-verde/2.jpg"
