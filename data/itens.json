@@ -322,5 +322,200 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "sapato-preto-zutti-croco",
+    "nome": "Sapato mocassim preto Zutti, textura croco, nº 37",
+    "preco": 40,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Sapato mocassim preto da Zutti, com textura de croco. Número 37. Em ótimo estado.",
+    "fotos": [
+      "fotos/sapato-preto-zutti-croco/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "sandalia-azul-36",
+    "nome": "Sandália azul de salto bloco, nº 36",
+    "preco": 60,
+    "condicao": "excelente estado, usada pouquíssimas vezes",
+    "dono": "gi",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Sandália azul-marinho de salto bloco, com tiras e costura aparente. Número 36. Em excelente estado, usada pouquíssimas vezes.",
+    "fotos": [
+      "fotos/sandalia-azul-36/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "mule-zutti-cobra-37",
+    "nome": "Mule Zutti estampa de cobra, nº 37",
+    "preco": 60,
+    "condicao": "excelente estado, usado pouquíssimas vezes",
+    "dono": "gi",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Mule de bico fino da Zutti, com estampa de cobra. Número 37. Em excelente estado, usado pouquíssimas vezes.",
+    "fotos": [
+      "fotos/mule-zutti-cobra-37/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "shorts-saia-zara-m",
+    "nome": "Shorts saia Zara, tamanho M",
+    "preco": 70,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Shorts saia da Zara, em tecido tipo tweed claro. Tamanho M. Em ótimo estado. O top preto da foto não está à venda.",
+    "fotos": [
+      "fotos/shorts-saia-zara-m/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "regata-zara-branca-preta",
+    "nome": "Regata Zara branca e preta, tamanho M",
+    "preco": 50,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Regata da Zara branca com acabamento preto e botões. Tamanho M. Em ótimo estado.",
+    "fotos": [
+      "fotos/regata-zara-branca-preta/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "calca-rosa-m",
+    "nome": "Calça rosa, tamanho M",
+    "preco": 35,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Calça rosa de pernas retas, com pregas na frente. Tamanho M. Em ótimo estado. O top bege da foto não está à venda.",
+    "fotos": [
+      "fotos/calca-rosa-m/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "capas-almofada-tokstok",
+    "nome": "Duas capas de almofada aveludadas Tok&Stok",
+    "preco": 50,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "decoração"
+    ],
+    "descricao": "Par de capas de almofada aveludadas da Tok&Stok, com estampa de mandala bordô. O preço é pelas duas. Em ótimo estado.",
+    "fotos": [
+      "fotos/capas-almofada-tokstok/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "conjunto-listrado-p",
+    "nome": "Conjunto listrado branco e azul, tamanho P",
+    "preco": 45,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "roupas"
+    ],
+    "descricao": "Conjunto de top e shorts listrados em branco e azul, com faixa na cintura. Tamanho P. Em ótimo estado.",
+    "fotos": [
+      "fotos/conjunto-listrado-p/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "nespresso-essenza-mini-c30",
+    "nome": "Cafeteira Nespresso Essenza Mini C30 com suporte para cápsulas",
+    "preco": 430,
+    "precoNovo": 829,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "cozinha"
+    ],
+    "descricao": "Cafeteira Nespresso Essenza Mini, modelo C30, 110 V, com suporte para cápsulas. Pressão de 19 bar, prepara espresso e lungo. Compatível com cápsulas Nespresso Original e similares. Em ótimo estado.\nDá para comprar a cafeteira e o espumador separados ou o kit completo (cafeteira, suporte de cápsulas e espumador) por R$ 600.",
+    "fotos": [
+      "fotos/nespresso-essenza-mini-c30/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "nespresso-aeroccino-3",
+    "nome": "Espumador de leite Nespresso Aeroccino 3",
+    "preco": 350,
+    "precoNovo": 576,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "cozinha"
+    ],
+    "descricao": "Espumador de leite Nespresso Aeroccino 3, modelo 3594. Faz espuma de leite quente ou fria e aquece o leite. Em ótimo estado.\nDá para comprar a cafeteira e o espumador separados ou o kit completo (cafeteira, suporte de cápsulas e espumador) por R$ 600.",
+    "fotos": [
+      "fotos/nespresso-aeroccino-3/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "nespresso-kit-essenza-aeroccino",
+    "nome": "Kit Nespresso: Essenza Mini C30, suporte de cápsulas e Aeroccino 3",
+    "preco": 600,
+    "precoNovo": 1405,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "cozinha"
+    ],
+    "descricao": "Kit completo: cafeteira Nespresso Essenza Mini C30 (110 V, 19 bar, espresso e lungo), suporte para cápsulas e espumador de leite Aeroccino 3 (modelo 3594, espuma quente ou fria). Em ótimo estado.\nTambém dá para comprar a cafeteira (R$ 430) ou o espumador (R$ 350) separados.",
+    "fotos": [
+      "fotos/nespresso-kit-essenza-aeroccino/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
+  },
+  {
+    "id": "sapato-vermelho-cavezzale-37",
+    "nome": "Sapato vermelho Cavezzale de couro, salto 9 cm, nº 37",
+    "preco": 100,
+    "condicao": "excelente estado, usado pouquíssimas vezes",
+    "dono": "gi",
+    "etiquetas": [
+      "calçados"
+    ],
+    "descricao": "Scarpin vermelho da Cavezzale, em couro legítimo, com salto bloco de 9 cm. Número 37. Em excelente estado, usado pouquíssimas vezes.",
+    "fotos": [
+      "fotos/sapato-vermelho-cavezzale-37/1.jpg"
+    ],
+    "reservado": false,
+    "adicionado": "2026-12-23"
   }
 ]
