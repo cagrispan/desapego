@@ -616,5 +616,41 @@
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
+  },
+  {
+    "id": "kit-snorkel-subea-100-38-39",
+    "nome": "Kit de snorkel Subea 100 azul, nadadeiras 38/39 (BR 37)",
+    "preco": 70,
+    "precoNovo": 159.99,
+    "condicao": "ótimo estado",
+    "dono": "gi",
+    "etiquetas": [
+      "esporte"
+    ],
+    "descricao": "Kit de snorkel Subea 100 (Decathlon), azul: máscara, tubo, nadadeiras e bolsa de tela. Nadadeiras tamanho 38/39 europeu (BR 37). Em ótimo estado. A foto mostra um dos dois kits à venda; eles são iguais, só muda o tamanho.",
+    "fotos": [
+      "fotos/kit-snorkel-subea-100-38-39/1.jpg"
+    ],
+    "referencia": "https://www.decathlon.com.br/conjunto-de-snorkel-100-adulto-subea/p",
+    "reservado": false,
+    "adicionado": "2026-12-29"
+  },
+  {
+    "id": "kit-snorkel-subea-100-42-43",
+    "nome": "Kit de snorkel Subea 100 azul, nadadeiras 42/43 (BR 41)",
+    "preco": 70,
+    "precoNovo": 159.99,
+    "condicao": "ótimo estado",
+    "dono": "carlos",
+    "etiquetas": [
+      "esporte"
+    ],
+    "descricao": "Kit de snorkel Subea 100 (Decathlon), azul: máscara, tubo, nadadeiras e bolsa de tela. Nadadeiras tamanho 42/43 europeu (BR 41). Em ótimo estado. A foto mostra um dos dois kits à venda; eles são iguais, só muda o tamanho.",
+    "fotos": [
+      "fotos/kit-snorkel-subea-100-42-43/1.jpg"
+    ],
+    "referencia": "https://www.decathlon.com.br/conjunto-de-snorkel-100-adulto-subea/p",
+    "reservado": false,
+    "adicionado": "2026-12-29"
   }
 ]
