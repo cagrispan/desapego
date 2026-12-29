@@ -356,22 +356,6 @@
     "adicionado": "2026-12-23"
   },
   {
-    "id": "mule-zutti-cobra-37",
-    "nome": "Mule Zutti estampa de cobra, nº 37",
-    "preco": 60,
-    "condicao": "excelente estado, usado pouquíssimas vezes",
-    "dono": "gi",
-    "etiquetas": [
-      "calçados"
-    ],
-    "descricao": "Mule de bico fino da Zutti, com estampa de cobra. Número 37. Em excelente estado, usado pouquíssimas vezes.",
-    "fotos": [
-      "fotos/mule-zutti-cobra-37/1.jpg"
-    ],
-    "reservado": false,
-    "adicionado": "2026-12-23"
-  },
-  {
     "id": "shorts-saia-zara-m",
     "nome": "Shorts saia Zara, tamanho M",
     "preco": 70,
@@ -388,22 +372,6 @@
     "adicionado": "2026-12-23"
   },
   {
-    "id": "regata-zara-branca-preta",
-    "nome": "Regata Zara branca e preta, tamanho M",
-    "preco": 50,
-    "condicao": "ótimo estado",
-    "dono": "gi",
-    "etiquetas": [
-      "roupas"
-    ],
-    "descricao": "Regata da Zara branca com acabamento preto e botões. Tamanho M. Em ótimo estado.",
-    "fotos": [
-      "fotos/regata-zara-branca-preta/1.jpg"
-    ],
-    "reservado": false,
-    "adicionado": "2026-12-23"
-  },
-  {
     "id": "calca-rosa-m",
     "nome": "Calça rosa, tamanho M",
     "preco": 35,
@@ -415,22 +383,6 @@
     "descricao": "Calça rosa de pernas retas, com pregas na frente. Tamanho M. Em ótimo estado. O top bege da foto não está à venda.",
     "fotos": [
       "fotos/calca-rosa-m/1.jpg"
-    ],
-    "reservado": false,
-    "adicionado": "2026-12-23"
-  },
-  {
-    "id": "capas-almofada-tokstok",
-    "nome": "Duas capas de almofada aveludadas Tok&Stok",
-    "preco": 50,
-    "condicao": "ótimo estado",
-    "dono": "gi",
-    "etiquetas": [
-      "decoração"
-    ],
-    "descricao": "Par de capas de almofada aveludadas da Tok&Stok, com estampa de mandala bordô. O preço é pelas duas. Em ótimo estado.",
-    "fotos": [
-      "fotos/capas-almofada-tokstok/1.jpg"
     ],
     "reservado": false,
     "adicionado": "2026-12-23"
